@@ -27,7 +27,7 @@ I am originally from Siliguri, a city nested at the base of the mighty Himalayas
 
 
 <br><br>
-If you are interested in collaboration or simply want to discuss work, please reach out. 
+If you are interested in potential collaboration or simply want to discuss work, please feel free to reach out. 
 
  
 <br><br>
