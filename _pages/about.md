@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <p style="font-family:Times New Roman; font-size: 0.94em;">
-I was a CS postdoc at UChicago CS. <br> 
+I have been a CS researcher at UChicago CS. <br> 
 My general research is in reliability and performance of systems (broadly construed), 
 at the crossroads of systems, architecture, and AI/ML.<br> 
 My current investigation areas relate to hardware reliability and application performance 
