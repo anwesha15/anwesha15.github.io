@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <p style="font-family:Times New Roman; font-size: 0.94em;">
-I am currently a CS researcher. <br> 
+I am a CS researcher. <br> 
 My general research is in reliability and performance of systems (broadly construed), 
 at the crossroads of systems, architecture, and AI/ML.<br> 
 My current investigation areas relate to hardware reliability and application performance 
