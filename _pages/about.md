@@ -26,8 +26,9 @@ Before that, I was a CS undergrad affiliated with WBUT, Kolkata, India.
 I am originally from Siliguri, a city nested at the base of the mighty Himalayas in North Bengal, India.
 
 
-<br><br>
-Email is the best way to reach me.  
+<!-- <br><br>
+Email is the best way to reach me. -->  
+
 </p>
 
 
