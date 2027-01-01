@@ -18,8 +18,8 @@ modeling for diverse accelerator architectures.
 I am deeply interested in developing energy-aware solutions to make systems more reliable, and designing cross-layer predictable methods to enhance accelerator performance for emerging architectures and applications.        
 
 <br><br>
-I was a CS post-doc at UChicago and Stanford University, after a 
-PhD in CS at NC State University, and a Masters in CS at IITB, India. 
+I was a CS post-doc at UChicago and SLAC/Stanford, after a 
+PhD in CS at NCSU, and a Masters in CS at IITB, India. 
 Before that, I was a CS undergrad affiliated with WBUT, Kolkata, India.
 
 <br><br>
